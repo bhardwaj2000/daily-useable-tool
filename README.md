@@ -2,6 +2,8 @@
 
 NotPad is a responsive, browser-based productivity toolkit built with React. It brings 20 commonly used utilities together in one searchable dashboard, with favorites, light/dark/system themes, and browser-local persistence for selected tools.
 
+**Live site:** [NotPad on GitHub Pages](https://bhardwaj2000.github.io/daily-useable-tool/)
+
 ## Features
 
 - Search tools by name or description
