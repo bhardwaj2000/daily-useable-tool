@@ -109,7 +109,7 @@ For hosts that use SPA routing fallback, configure unknown routes to serve `inde
 
 ## GitHub Pages Deployment
 
-GitHub Actions builds and deploys the app to [GitHub Pages](https://bhardwaj2000.github.io/daily-useable-tool/) whenever changes are pushed to `main`. You can also start a deployment manually from the repository's **Actions** tab.
+The production build is hosted on [GitHub Pages](https://bhardwaj2000.github.io/daily-useable-tool/) from the `gh-pages` branch. After changing the app, run `npm run build` and publish the contents of `build/` to `gh-pages` to update the site.
 
 ## Project Structure
 
