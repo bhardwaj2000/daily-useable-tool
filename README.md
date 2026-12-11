@@ -107,6 +107,10 @@ The generated `build/` directory can be deployed to any static hosting provider 
 
 For hosts that use SPA routing fallback, configure unknown routes to serve `index.html`. This app currently uses client-side state rather than URL routes.
 
+## GitHub Pages Deployment
+
+GitHub Actions builds and deploys the app to [GitHub Pages](https://bhardwaj2000.github.io/daily-useable-tool/) whenever changes are pushed to `main`. You can also start a deployment manually from the repository's **Actions** tab.
+
 ## Project Structure
 
 ```text
